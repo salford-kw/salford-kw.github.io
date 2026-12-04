@@ -233,7 +233,7 @@ def render(p):
 <header>
   <div class="top"><a href="/en/">Salford</a><a class="lang" href="{p['ar']}" hreflang="ar" lang="ar">عربي</a></div>
   <a href="/en/" aria-label="Salford home">{LOGO}</a>
-  <div class="badges"><span class="badge">Delivery &amp; installation across Kuwait</span><span class="badge">Daily 10 am – 9 pm</span><span class="badge"><a href="tel:{PHONE}">{PHONE_DISPLAY}</a></span></div>
+  <div class="badges"><span class="badge">Delivery &amp; installation across Kuwait</span><span class="badge">Daily 10 am – 9 pm</span><span class="badge"><a href="https://wa.me/96555943343">WhatsApp {PHONE_DISPLAY}</a></span></div>
 </header>
 <main class="wrap">
 {crumb_html}
@@ -995,7 +995,7 @@ PAGES.append(dict(
 <ul>
 <li><strong>Coverage:</strong> delivery and installation in every area of Kuwait.</li>
 <li><strong>Hours:</strong> every day, 10 am to 9 pm.</li>
-<li><strong>Phone and WhatsApp:</strong> <a href="tel:+96555943343">+965 5594 3343</a>.</li>
+<li><strong>WhatsApp:</strong> <a href="https://wa.me/96555943343">+965 5594 3343</a>.</li>
 <li><strong>Payment:</strong> KNET, Wamd, cash or bank transfer.</li>
 </ul>
 </section>""",
@@ -1225,7 +1225,7 @@ PAGES.append(dict(
     body="""<section>
 <h2>Ways to reach us</h2>
 <ul>
-<li><strong>WhatsApp and phone:</strong> <a href="tel:+96555943343">+965 5594 3343</a></li>
+<li><strong>WhatsApp:</strong> <a href="https://wa.me/96555943343">+965 5594 3343</a></li>
 <li><strong>Hours:</strong> every day, 10 am to 9 pm</li>
 <li><strong>Instagram:</strong> <a href="https://www.instagram.com/salforad/" target="_blank" rel="noopener">@salforad</a></li>
 <li><strong>TikTok:</strong> <a href="https://www.tiktok.com/@salford_kuwait" target="_blank" rel="noopener">@salford_kuwait</a></li>
